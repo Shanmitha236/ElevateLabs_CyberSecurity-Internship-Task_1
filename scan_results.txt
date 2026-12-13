@@ -1,5 +1,5 @@
-# Nmap 7.993 scan initiated Sun Dec 13 15:34:49 2026 as: nmap -sS -oN D:\\CyberSecurity_Internship\\Task_1_Port_Scanning\\current_scan_results.txt 10.112.47.136
-Nmap scan report for 10.112.47.136
+
+Nmap scan report for Host 1
 Host is up (0.00080s latency).
 Not shown: 980 closed tcp ports (reset)
 PORT     STATE    SERVICE
@@ -24,4 +24,3 @@ PORT     STATE    SERVICE
 1433/tcp filtered ms-sql-s
 1521/tcp open     oracle
 
-# Nmap done at Sun Dec 13 15:34:51 2026 -- 1 IP address (1 host up) scanned in 2.41 seconds
